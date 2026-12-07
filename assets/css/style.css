@@ -7,13 +7,13 @@
 --blobc:rgba(88,29,29,.55);--sparkc:#d6453a;--frame:#581d1d;--shadow:0 30px 60px -20px rgba(0,0,0,.7);--shadow2:0 8px 20px rgba(0,0,0,.4);
 --chip:#ecebeb;--chipfg:#581d1d;
 --card:#262324;--cardline:#343031;--feat:#581d1d;--featfg:#ecebeb;--featfg2:#e3d6d5;--feath:#fff;--featmut:#c79a96;--featblob:#642322;
---live-bg:rgba(236,235,235,.12);--live:#ecebeb;--build-bg:rgba(214,69,58,.16);--build:#ef7b70;--soon-bg:rgba(169,165,166,.16);--soon:#c9c5c6;
+--live-bg:rgba(72,187,120,.18);--live:#7ddea8;--build-bg:rgba(214,69,58,.16);--build:#ef7b70;--soon-bg:rgba(169,165,166,.16);--soon:#c9c5c6;
 --band:#581d1d;--bandfg:#ecebeb;--bandfg2:#d9c4c2;--bandh:#fff;--bandblob:#642322;--bandspark:#d6453a;--socbg:#1d1b1c;--socfg:#ecebeb;--tg-bg:#262324;--tg-line:#3d393a;--tg-knob:#581d1d;--tg-ic:#8a8687;--tg-on:#ecebeb;}
 [data-theme=light]{--bg:#ebe9e9;--fg:#1d1b1c;--fg2:#4d4849;--h:#1d1b1c;--mut:#7a7576;--mut2:#8f8a8b;--acc:#b8342b;--line2:#c4c0c0;
 --blobc:rgba(169,165,166,.28);--sparkc:#d6453a;--frame:#fff;--shadow:0 30px 60px -24px rgba(47,21,23,.45);--shadow2:0 8px 18px rgba(47,21,23,.25);
 --chip:#1d1b1c;--chipfg:#ecebeb;
 --card:#f6f5f5;--cardline:#dcd9d9;--feat:#581d1d;--featfg:#ecebeb;--featfg2:#e3d6d5;--feath:#fff;--featmut:#c79a96;--featblob:#642322;
---live-bg:#1d1b1c;--live:#ecebeb;--build-bg:rgba(214,69,58,.12);--build:#b8342b;--soon-bg:#dcd9d9;--soon:#4d4849;
+--live-bg:rgba(34,150,90,.14);--live:#1a7f4b;--build-bg:rgba(214,69,58,.12);--build:#b8342b;--soon-bg:#dcd9d9;--soon:#4d4849;
 --band:#1d1b1c;--bandfg:#ecebeb;--bandfg2:#a9a5a6;--bandh:#fff;--bandblob:#2c2829;--bandspark:#d6453a;--socbg:#2c2829;--socfg:#ecebeb;--tg-bg:#f6f5f5;--tg-line:#c4c0c0;--tg-knob:#d6453a;--tg-ic:#8a8687;--tg-on:#fff;}
 .logo-l{display:none}[data-theme=light] .logo-l{display:block}[data-theme=light] .logo-d{display:none}
 html{color-scheme:dark}[data-theme=light]{color-scheme:light}
@@ -79,7 +79,9 @@ h1 .r{color:var(--red)}
 .card.feat h3{font-size:54px;color:var(--feath)}
 .card p{margin:0;font-size:16px;line-height:1.5;color:var(--fg2)}
 .card.feat p{color:var(--featfg2);font-size:18px;max-width:480px}
+.gos{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
 .go{margin-top:16px;align-self:flex-start;font-weight:700;font-size:15px;color:var(--acc);display:inline-flex;gap:6px}
+.gos .go{margin-top:0}
 .card.feat .go{background:var(--red);color:#fff;padding:9px 16px;border-radius:999px}
 
 .earlier{margin-top:72px}
