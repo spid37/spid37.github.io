@@ -37,7 +37,8 @@ a{color:inherit;text-decoration:none}
 .sp{display:inline-block;width:1em;height:1em;fill:currentColor}
 .sp svg{width:100%;height:100%;display:block}
 nav{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
-.logo{display:inline-block;font:400 44px/1 'Russo One',sans-serif;letter-spacing:-.23px;color:#f7f0e7;white-space:nowrap;padding:4px 7px 8px 4px;margin:-4px -7px -8px -4px;text-shadow:-2.2px 0 0 rgba(255,62,56,.90),2.2px 0 0 rgba(85,211,211,.82),0 2.8px 0 #4b2422,0 0 18px rgba(230,50,42,.40)}
+.logo{display:inline-flex;align-items:center;gap:10px;font:400 44px/1 'Russo One',sans-serif;letter-spacing:-.23px;color:#f7f0e7;white-space:nowrap;padding:4px 7px 8px 4px;margin:-4px -7px -8px -4px;text-shadow:-2.2px 0 0 rgba(255,62,56,.90),2.2px 0 0 rgba(85,211,211,.82),0 2.8px 0 #4b2422,0 0 18px rgba(230,50,42,.40)}
+.logo img{width:36px;height:36px;border-radius:23%;object-fit:cover;object-position:center 22%;display:block;flex:none;border:2px solid #642322;box-shadow:none;text-shadow:none;transform:translateY(1px)}
 .logo span{color:#ff5a4f}
 [data-theme=light] .logo{color:#1d1b1c;text-shadow:-1.5px 0 0 rgba(214,69,58,.58),1.5px 0 0 rgba(46,148,148,.46),0 2px 0 rgba(88,29,29,.28)}
 [data-theme=light] .logo span{color:#d6453a}
@@ -112,7 +113,8 @@ footer{display:flex;justify-content:space-between;margin-top:30px;font-family:DM
 
 @media (max-width:900px){
   .wrap{padding:18px 18px 30px;overflow:hidden}
-  .logo{font-size:34px;letter-spacing:-.18px;padding:3px 5px 6px 3px;margin:-3px -5px -6px -3px;text-shadow:-1.7px 0 0 rgba(255,62,56,.90),1.7px 0 0 rgba(85,211,211,.82),0 2.1px 0 #4b2422,0 0 13px rgba(230,50,42,.36)}
+  .logo{font-size:34px;letter-spacing:-.18px;gap:8px;padding:3px 5px 6px 3px;margin:-3px -5px -6px -3px;text-shadow:-1.7px 0 0 rgba(255,62,56,.90),1.7px 0 0 rgba(85,211,211,.82),0 2.1px 0 #4b2422,0 0 13px rgba(230,50,42,.36)}
+  .logo img{width:28px;height:28px;border-width:1.5px}
   [data-theme=light] .logo{text-shadow:-1.25px 0 0 rgba(214,69,58,.58),1.25px 0 0 rgba(46,148,148,.46),0 1.5px 0 rgba(88,29,29,.28)}
   nav .links a:not(:last-child){display:none}
   .hero{grid-template-columns:1fr;padding:36px 0 50px;gap:44px}
