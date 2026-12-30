@@ -103,7 +103,7 @@ h1 .r{color:var(--red)}
 .else>h2,.else>p,.else>.soc{position:relative;z-index:1}
 .else h2{font-family:Baloo;font-weight:800;font-size:46px;margin:0 0 6px;color:var(--bandh)}
 .else p{margin:0 0 26px;color:var(--bandfg2);font-size:17px}
-.soc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.soc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .soc a{display:flex;align-items:center;gap:14px;background:var(--socbg);border-radius:20px;padding:18px 20px;color:var(--socfg)}
 .soc svg{width:26px;height:26px;fill:currentColor;flex:none}
 .soc b{display:block;font-family:Baloo;font-weight:700;font-size:22px;line-height:1.1}
