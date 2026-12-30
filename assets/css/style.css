@@ -2,6 +2,7 @@
 @font-face{font-family:Baloo;src:url('/assets/fonts/Baloo2-VariableFont_wght.ttf');font-weight:400 800}
 @font-face{font-family:DMS;src:url('/assets/fonts/DMSans-VariableFont_opsz,wght.ttf');font-weight:100 1000}
 @font-face{font-family:DMM;src:url('/assets/fonts/DMMono-Medium.ttf')}
+@font-face{font-family:'Russo One';src:url('/assets/fonts/RussoOne-S3R.woff2') format('woff2'),url('/assets/fonts/RussoOne-S3R.woff') format('woff');font-weight:400;font-style:normal;font-display:block}
 :root{--ox:#581d1d;--blob:#642322;--deep:#2f1517;--red:#d6453a;--redl:#e8746a}
 :root,[data-theme=dark]{--bg:#1d1b1c;--fg:#ecebeb;--fg2:#bdb9ba;--h:#f4f3f3;--mut:#8a8687;--mut2:#8a8687;--acc:#e8746a;--line2:#3d393a;
 --blobc:rgba(88,29,29,.55);--sparkc:#d6453a;--frame:#581d1d;--shadow:0 30px 60px -20px rgba(0,0,0,.7);--shadow2:0 8px 20px rgba(0,0,0,.4);
@@ -15,7 +16,6 @@
 --card:#f6f5f5;--cardline:#dcd9d9;--feat:#581d1d;--featfg:#ecebeb;--featfg2:#e3d6d5;--feath:#fff;--featmut:#c79a96;--featblob:#642322;
 --live-bg:rgba(34,150,90,.14);--live:#1a7f4b;--build-bg:rgba(214,69,58,.12);--build:#b8342b;--soon-bg:#dcd9d9;--soon:#4d4849;
 --band:#1d1b1c;--bandfg:#ecebeb;--bandfg2:#a9a5a6;--bandh:#fff;--bandblob:#2c2829;--bandspark:#d6453a;--socbg:#2c2829;--socfg:#ecebeb;--tg-bg:#f6f5f5;--tg-line:#c4c0c0;--tg-knob:#d6453a;--tg-ic:#8a8687;--tg-on:#fff;}
-.logo-l{display:none}[data-theme=light] .logo-l{display:block}[data-theme=light] .logo-d{display:none}
 html{color-scheme:dark}[data-theme=light]{color-scheme:light}
 .toggle{position:relative;display:block;width:76px;height:38px;border-radius:999px;background:var(--tg-bg);border:2px solid var(--tg-line);padding:0;cursor:pointer}
 .toggle .k{position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:50%;background:var(--tg-knob);transition:transform .25s ease;box-shadow:0 2px 6px rgba(0,0,0,.3);z-index:1}
@@ -37,7 +37,11 @@ a{color:inherit;text-decoration:none}
 .sp{display:inline-block;width:1em;height:1em;fill:currentColor}
 .sp svg{width:100%;height:100%;display:block}
 nav{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}
-nav img{height:52px;display:block}
+.logo{display:inline-flex;align-items:center;gap:10px;font:400 44px/1 'Russo One',sans-serif;letter-spacing:-.23px;color:#f7f0e7;white-space:nowrap;padding:4px 7px 8px 4px;margin:-4px -7px -8px -4px;text-shadow:-2.2px 0 0 rgba(255,62,56,.90),2.2px 0 0 rgba(85,211,211,.82),0 2.8px 0 #4b2422,0 0 18px rgba(230,50,42,.40)}
+.logo img{width:36px;height:36px;border-radius:23%;object-fit:cover;object-position:center 22%;display:block;flex:none;border:2px solid #642322;box-shadow:none;text-shadow:none;transform:translateY(1px)}
+.logo span{color:#ff5a4f}
+[data-theme=light] .logo{color:#1d1b1c;text-shadow:-1.5px 0 0 rgba(214,69,58,.58),1.5px 0 0 rgba(46,148,148,.46),0 2px 0 rgba(88,29,29,.28)}
+[data-theme=light] .logo span{color:#d6453a}
 nav .links{display:flex;gap:30px;font-weight:600;font-size:16px;color:var(--mut)}
 nav .links a:last-child{color:var(--fg);border:2px solid var(--line2);padding:8px 16px;border-radius:999px}
 
@@ -99,7 +103,7 @@ h1 .r{color:var(--red)}
 .else>h2,.else>p,.else>.soc{position:relative;z-index:1}
 .else h2{font-family:Baloo;font-weight:800;font-size:46px;margin:0 0 6px;color:var(--bandh)}
 .else p{margin:0 0 26px;color:var(--bandfg2);font-size:17px}
-.soc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.soc{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .soc a{display:flex;align-items:center;gap:14px;background:var(--socbg);border-radius:20px;padding:18px 20px;color:var(--socfg)}
 .soc svg{width:26px;height:26px;fill:currentColor;flex:none}
 .soc b{display:block;font-family:Baloo;font-weight:700;font-size:22px;line-height:1.1}
@@ -109,7 +113,9 @@ footer{display:flex;justify-content:space-between;margin-top:30px;font-family:DM
 
 @media (max-width:900px){
   .wrap{padding:18px 18px 30px;overflow:hidden}
-  nav img{height:40px}
+  .logo{font-size:34px;letter-spacing:-.18px;gap:8px;padding:3px 5px 6px 3px;margin:-3px -5px -6px -3px;text-shadow:-1.7px 0 0 rgba(255,62,56,.90),1.7px 0 0 rgba(85,211,211,.82),0 2.1px 0 #4b2422,0 0 13px rgba(230,50,42,.36)}
+  .logo img{width:28px;height:28px;border-width:1.5px}
+  [data-theme=light] .logo{text-shadow:-1.25px 0 0 rgba(214,69,58,.58),1.25px 0 0 rgba(46,148,148,.46),0 1.5px 0 rgba(88,29,29,.28)}
   nav .links a:not(:last-child){display:none}
   .hero{grid-template-columns:1fr;padding:36px 0 50px;gap:44px}
   h1{font-size:60px;letter-spacing:-1.5px}
